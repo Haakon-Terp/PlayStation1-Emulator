@@ -18,7 +18,4 @@ if [[ ! -x "$EXECUTABLE" ]]; then
     exit 1
 fi
 
-echo "Running PS1 Emulator (${BUILD_TYPE})..."
-echo ""
-
 exec "./$EXECUTABLE"
