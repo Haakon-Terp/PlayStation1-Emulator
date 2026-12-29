@@ -1,5 +1,5 @@
 #include "frontend/window.h"
-#include "settings.h"
+#include "common/settings.h"
 
 #include <SDL.h>
 #include <stdbool.h>
